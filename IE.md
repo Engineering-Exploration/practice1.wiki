@@ -1,7 +1,39 @@
 # 1. Heading 1
-|sl.no|Name|Division|
+|Sl.no|Name|Divison|
+|-----|----|------|
+|1|Bhartesh|B|
+|2|Jason|B|
 
-|1|Sandeep|B|
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 B Division Exploration
